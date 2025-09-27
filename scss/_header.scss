@@ -1,0 +1,40 @@
+@use 'variables';
+
+header.container{
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: variables.$color-grey;
+    position: relative;
+
+    &:hover::after {
+        content: "";
+        position: absolute;
+        bottom: -10px;        /* debajo del texto */
+        left: 0;
+        width: 50%;       /* solo hasta la mitad */
+        height: 3px;      /* grosor */
+        background: variables.$color-pink;
+    }
+
+    &:hover{
+        color: variables.$color-white;
+    }
+}
+
+nav ul{
+    display: flex;
+    gap:50px;
+    list-style: none;
+    padding-right: 50px;
+}
+
+
+

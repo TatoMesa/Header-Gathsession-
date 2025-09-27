@@ -1,0 +1,7 @@
+@use 'variables';
+body {
+  background-color: variables.$color-black; // Gris claro de fondo
+  margin: 0;
+  padding: 0;
+
+}
